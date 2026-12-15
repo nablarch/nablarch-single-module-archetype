@@ -67,11 +67,11 @@
     <version.plugins.source>3.3.1</version.plugins.source>
     <version.plugins.gpg>3.2.5</version.plugins.gpg>
     <version.plugins.central-publishing>0.7.0</version.plugins.central-publishing>
-    <version.plugins.jacoco>0.8.12</version.plugins.jacoco>
+    <version.plugins.jacoco>0.8.16</version.plugins.jacoco>
     <version.plugins.build-helper-maven>3.6.0</version.plugins.build-helper-maven>
     <version.plugins.jib>3.4.2</version.plugins.jib>
-    <version.plugins.spotbugs>4.8.6.2</version.plugins.spotbugs>
-    <spotbugs.version>4.8.6</spotbugs.version>
+    <version.plugins.spotbugs>4.9.8.5</version.plugins.spotbugs>
+    <spotbugs.version>4.9.8</spotbugs.version>
     <version.plugins.release>3.1.1</version.plugins.release>
     <version.plugins.unpublished.api.checker>1.0.1</version.plugins.unpublished.api.checker>
     <version.plugins.findsecbugs>1.13.0</version.plugins.findsecbugs>
